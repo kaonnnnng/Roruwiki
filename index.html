@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoruWiki</title>
+  <!-- 저장된 테마를 화면 그리기 전에 적용 (깜빡임 방지) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("roru-theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/roru.css">
+</head>
+<body>
+  <header class="nav" id="nav"></header>
+
+  <div class="layout">
+    <main class="card article" id="article">불러오는 중…</main>
+    <aside class="sidebar" id="sidebar"></aside>
+  </div>
+
+  <footer class="footer">
+    RoruWiki — 우리 서버 모드팩 위키 · Minecraft 1.20.1 Forge · 이 위키는 Mojang, 각 모드 제작자와 관계없는 비공식 문서입니다.
+  </footer>
+
+  <div class="float-ctl">
+    <button type="button" id="toTop" title="맨 위로" aria-label="맨 위로">▲</button>
+    <button type="button" id="toBottom" title="맨 아래로" aria-label="맨 아래로">▼</button>
+  </div>
+
+  <script src="js/roru.js"></script>
+  <script src="data/mods.js"></script>
+  <script src="pages/_pages.js"></script>
+</body>
+</html>
