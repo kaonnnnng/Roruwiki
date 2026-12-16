@@ -1,6 +1,6 @@
 Roru.page({
   title: "서버 전용 조합법",
-  updated: "2026-12-14",
+  updated: "2026-12-16",
   aliases: ["서버 조합법", "추가 조합법", "데이터팩 조합법", "Tweaks", "RoruWiki Tweaks"],
   body: `
 <p class="lead">이 서버에만 있는 조합법과 규칙입니다. 호스트의 세계에 넣은 데이터팩으로 추가했기 때문에 <b>JEI에도 표시됩니다</b>.</p>
@@ -22,6 +22,8 @@ Roru.page({
 <table>
 <tr><th>내용</th><th>자세히</th></tr>
 <tr><td><b>Iron Chests 상자를 Create 구조물에서 저장소로 인식</b></td><td>철·금·다이아몬드 상자 등 14종(함정 상자 포함)을 Create의 움직이는 구조물(수레, 열차, 기계 베어링 등)에 붙이면 저장소로 쓰입니다. 기계 손이나 수확기가 그 상자에 아이템을 넣고 뺄 수 있습니다. 데이터팩 <code>RoruWiki_CreateStorage.zip</code></td></tr>
+<tr><td><b>목걸이 칸 2개</b></td><td>장신구 창의 목걸이 칸이 1개에서 2개로 늘었습니다. 집중의 목걸이와 다른 목걸이를 같이 낄 수 있습니다. 데이터팩 <code>RoruWiki_Tweaks.zip</code></td></tr>
+<tr><td><b>탈것도 회복·보호 주문 대상</b></td><td>말·당나귀·노새·라마·낙타·앵무새도 [[Iron's Spells 'n Spellbooks|Iron's Spells]]의 범위 회복·보호 주문(강화, 재생의 구름, 치유의 원)을 같이 받습니다. 길들인 펫은 원래 받습니다. 데이터팩 <code>RoruWiki_Tweaks.zip</code></td></tr>
 <tr><td><b>오리진 밸런스 조정</b></td><td>벽 통과, 순간이동, 방어구 제한 등을 조정했습니다. [[오리진 밸런스 조정]] 참고</td></tr>
 <tr><td><b>아군 공격 방지</b></td><td>[[Parties]] 파티에서 파티장이 <code>/parties friendlyfire off</code></td></tr>
 </table>
