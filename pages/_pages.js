@@ -14,6 +14,7 @@ Roru.loadPages([
   "parties",
   "server_recipes",
   "boss_route",
+  "boss_guide",
   "terrain",
   "weapons",
   "items",
