@@ -18,5 +18,6 @@ Roru.loadPages([
   "terrain",
   "weapons",
   "items",
-  "mods_filled"
+  "mods_filled",
+  "mods_filled2"
 ]);
