@@ -16,5 +16,6 @@ Roru.loadPages([
   "boss_route",
   "terrain",
   "weapons",
-  "items"
+  "items",
+  "mods_filled"
 ]);
