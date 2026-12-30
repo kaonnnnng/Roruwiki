@@ -11,7 +11,7 @@ Roru.page({
 <tr><th>서버 주소</th><td><code>mc.roruworld.kro.kr</code></td></tr>
 <tr><th>버전</th><td>Minecraft 1.20.1 · Forge 47.4.29</td></tr>
 <tr><th>모드팩</th><td><b>전체</b>(셰이더·미니맵·편의 모드 포함) 또는 <b>컴팩트</b>(접속·플레이에 필요한 모드만) 중 하나</td></tr>
-<tr><th>음성 채팅</th><td>Simple Voice Chat. 게임 안에서 <kbd>V</kbd>로 설정 ([[Simple Voice Chat]])</td></tr>
+<tr><th>음성 채팅</th><td>Simple Voice Chat. 게임 안에서 <kbd>V</kbd>(추천 키 설정이면 <kbd>[</kbd>)로 설정 창을 엽니다 ([[Simple Voice Chat]])</td></tr>
 </table>
 
 <h2>접속법</h2>
