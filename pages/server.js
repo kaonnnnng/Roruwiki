@@ -11,7 +11,6 @@ Roru.page({
 <tr><th>서버 주소</th><td><code>mc.roruworld.kro.kr</code></td></tr>
 <tr><th>버전</th><td>Minecraft 1.20.1 · Forge 47.4.29</td></tr>
 <tr><th>모드팩</th><td><b>전체</b>(셰이더·미니맵·편의 모드 포함) 또는 <b>컴팩트</b>(접속·플레이에 필요한 모드만) 중 하나</td></tr>
-<tr><th>입장</th><td>화이트리스트. 처음 들어오기 전에 마인크래프트 닉네임을 호스트에게 알려 주세요</td></tr>
 <tr><th>음성 채팅</th><td>Simple Voice Chat. 게임 안에서 <kbd>V</kbd>로 설정 ([[Simple Voice Chat]])</td></tr>
 </table>
 
@@ -46,7 +45,6 @@ Roru.page({
 <table>
 <tr><th>증상</th><th>확인할 것</th></tr>
 <tr><td>접속하자마자 모드가 맞지 않는다고 나옴</td><td>화면에 나온 모드를 확인합니다. 예전 모드가 <code>mods</code> 폴더에 남아 있지 않은지, 모드팩을 최신본으로 받았는지 확인하세요</td></tr>
-<tr><td>화이트리스트에 없다고 나옴</td><td>호스트에게 닉네임을 알려 등록을 요청하세요</td></tr>
 <tr><td>서버에 연결할 수 없음</td><td>주소 철자를 확인하고, 서버가 열려 있는지 호스트에게 물어보세요</td></tr>
 <tr><td>게임이 켜지다가 꺼짐 / 튕김</td><td>램을 6GB 이상 줬는지 확인합니다. 그래도 튕기면 <code>.minecraft\\crash-reports</code>에 생긴 파일을 호스트에게 보냅니다</td></tr>
 <tr><td>음성 채팅 아이콘에 줄이 그어져 있음</td><td>음성 서버에 연결되지 않은 상태입니다. 호스트에게 알려 주세요</td></tr>
