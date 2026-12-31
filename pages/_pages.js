@@ -19,5 +19,6 @@ Roru.loadPages([
   "weapons",
   "items",
   "mods_filled",
-  "mods_filled2"
+  "mods_filled2",
+  "mods_filled3"
 ]);

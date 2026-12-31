@@ -149,22 +149,28 @@ Roru.page({
 
 Roru.page({
   title: "Immersive Portals",
-  updated: "2026-12-21",
+  updated: "2026-12-31",
   aliases: ["이머시브 포털", "포털"],
   categories: ["길찾기·이동"],
   links: [{ label: "공식 페이지", url: "https://qouteall.fun/immptl" }],
   body: `
-<p class="lead">포털 너머의 풍경이 그대로 보이고, 걸어서 자연스럽게 지나갈 수 있게 합니다.</p>
+<box type="warn"><p><b>현재 서버에서는 비활성화했습니다.</b> 모드는 들어 있지만 설정에서 포털 기능을 꺼 두었기 때문에, 네더·엔드 포털은 <b>바닐라와 똑같이</b> 동작합니다(보라색 화면 → 이동). 포털 너머가 보이지 않는 것이 정상입니다.</p></box>
 
-<h2>이 서버에서</h2>
-<ul>
-<li><b>네더 포털</b>: 포털 안에 반대편 차원이 비쳐 보이고, 화면 전환 없이 걸어 들어갑니다. 반대편 청크를 미리 불러오기 때문에 포털 근처에서는 조금 무거울 수 있습니다.</li>
-<li><b>추가 차원(alternate1~5)</b>: 이 모드가 실험용 차원 5개를 등록하지만, 이 세계에서는 아무도 들어가지 않았고 쓰지 않습니다.</li>
-<li>설치된 3.0.7은 <b>미리보기(preview) 버전</b>입니다. 접속할 때 채팅에 "안정되지 않은 버전"이라는 경고가 뜨는 것은 정상입니다.</li>
-</ul>
+<p class="lead">원래는 포털 너머의 풍경이 그대로 보이고, 화면 전환 없이 걸어서 지나갈 수 있게 하는 모드입니다.</p>
 
-<h2>문제가 생기면</h2>
-<p>셰이더([[Oculus]])나 Embeddium과 같은 렌더링 부분을 함께 고치기 때문에, 그래픽 관련 튕김의 원인이 될 수 있습니다. 화면 렌더링 중 튕기는 일이 반복되면 호스트에게 알려 주세요. 설정에서 <code>netherPortalMode</code>·<code>endPortalMode</code>를 <code>"vanilla"</code>로 바꾸면 포털이 바닐라처럼 동작합니다.</p>
+<h2>비활성화한 이유</h2>
+<p>포털 너머를 보여 주려면 서버가 플레이어 근처 포털의 <b>반대편 차원 청크까지 미리 불러와야</b> 합니다. 인원이 늘어난 전용 서버에서는 메모리와 서버 부하가 커서 꺼 두었습니다.</p>
+
+<h2>설정 (호스트·모드팩용)</h2>
+<p><code>config/immersive_portals.json</code>에서 다음처럼 바꿔 두었습니다. 배포 모드팩에도 같은 설정이 들어 있습니다.</p>
+<table>
+<tr><th>항목</th><th>값</th><th>뜻</th></tr>
+<tr><td><code>netherPortalMode</code></td><td><code>vanilla</code></td><td>네더 포털을 바닐라 방식으로</td></tr>
+<tr><td><code>endPortalMode</code></td><td><code>vanilla</code></td><td>엔드 포털을 바닐라 방식으로</td></tr>
+<tr><td><code>enableCrossPortalView</code></td><td><code>false</code></td><td>포털 너머 보기 끔</td></tr>
+<tr><td><code>enableMirrorCreation</code></td><td><code>false</code></td><td>거울 만들기 끔</td></tr>
+</table>
+<p><code>netherPortalMode</code>에는 <code>disabled</code> 값도 있지만, 이건 네더 포털 자체를 막아 버리니 쓰지 않습니다.</p>
 `
 });
 
@@ -197,26 +203,22 @@ Roru.page({
 
 Roru.page({
   title: "e4mc",
-  updated: "2026-12-21",
-  aliases: ["접속 주소", "LAN 열기", "서버 주소"],
+  updated: "2026-12-31",
+  aliases: ["LAN 열기"],
   categories: ["성능·서버"],
   links: [{ label: "공식 페이지", url: "https://modrinth.com/mod/e4mc" }],
   body: `
-<p class="lead">호스트가 싱글플레이 세계를 <b>LAN으로 열면</b>, 다른 곳에 있는 친구도 접속할 수 있는 주소를 만들어 줍니다. 이 서버의 접속 방식입니다.</p>
+<box type="warn"><p><b>현재 사용하지 않습니다.</b> 로루월드는 이제 전용 서버(<code>mc.roruworld.kro.kr</code>)로 운영합니다. 접속 방법은 [[서버 안내]]를 보세요. 이 모드는 서버와 배포 모드팩에서 모두 뺐습니다.</p></box>
 
-<h2>호스트</h2>
-<ol>
-<li>세계에 들어가서 <kbd>Esc</kbd> → <b>LAN으로 열기</b>를 누릅니다.</li>
-<li>채팅에 <code>….e4mc.link</code> 형태의 주소가 뜹니다. 클릭하면 복사됩니다.</li>
-<li>주소를 친구들에게 보냅니다. 세계를 새로 열 때마다 주소가 바뀔 수 있습니다.</li>
-</ol>
+<p class="lead">호스트가 싱글플레이 세계를 <b>LAN으로 열면</b>, 다른 곳에 있는 친구도 접속할 수 있는 주소를 만들어 주는 모드입니다. 포트포워딩이 안 되던 시절 이 서버의 접속 방식이었습니다.</p>
 
-<h2>친구</h2>
+<fold title="예전 사용법 (참고용)">
 <ol>
-<li><b>멀티플레이</b> → <b>직접 연결</b>(또는 서버 추가)에 받은 주소를 붙여 넣습니다.</li>
-<li>모드 목록이 호스트와 같아야 접속됩니다. 맞추는 방법은 [[서버 안내]]에 있습니다.</li>
+<li>호스트가 세계에 들어가 <kbd>Esc</kbd> → <b>LAN으로 열기</b>를 누르면 채팅에 <code>….e4mc.link</code> 주소가 뜹니다.</li>
+<li>친구는 <b>멀티플레이</b> → <b>직접 연결</b>에 그 주소를 넣습니다.</li>
+<li>호스트가 게임을 끄면 서버도 꺼지고, 음성 채팅 포트를 넘겨주지 못해 음성 채팅이 연결되지 않았습니다.</li>
 </ol>
-<p>호스트가 게임을 끄면 서버도 꺼집니다.</p>
+</fold>
 `
 });
 
