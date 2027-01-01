@@ -484,3 +484,59 @@ Roru.page({
 <p>Tinkers 무기에 [[Better Combat]]의 <b>무기별 공격 동작</b>(휘두르기 범위, 콤보)을 적용합니다. 따로 설정할 것은 없습니다.</p>
 `
 });
+
+Roru.page({
+  title: "Server Nick",
+  updated: "2027-01-01",
+  aliases: ["서버 닉", "닉네임", "닉네임 변경", "/nick", "nick", "닉네임 이름표", "servernick"],
+  categories: ["소통"],
+  links: [{ label: "CurseForge", url: "https://www.curseforge.com/minecraft/mc-mods/server-nick" }],
+  body: `
+<p class="lead">서버 안에서 보이는 <b>이름(닉네임)</b>을 자유롭게 바꿉니다. 마인크래프트 계정 이름은 그대로이고, 보이는 이름만 바뀝니다.</p>
+
+<h2>바꾸는 법</h2>
+<h3>명령어</h3>
+<table class="full">
+<tr><th>명령어</th><th>하는 일</th><th>누가</th></tr>
+<tr><td><code>/nick 이름</code></td><td>내 닉네임 바꾸기</td><td>모두</td></tr>
+<tr><td><code>/nick clear</code></td><td>원래 이름으로 되돌리기</td><td>모두</td></tr>
+<tr><td><code>/realname 닉네임</code></td><td>그 닉네임의 원래 계정 이름 찾기</td><td>모두</td></tr>
+<tr><td><code>/nick set 플레이어 이름</code></td><td>다른 사람 닉네임 바꾸기</td><td>관리자</td></tr>
+<tr><td><code>/nick clearfor 플레이어</code></td><td>다른 사람 닉네임 지우기</td><td>관리자</td></tr>
+</table>
+
+<h3>닉네임 이름표</h3>
+<ul>
+<li><b>이름표 + 종이</b>로 만듭니다. 크리에이티브 도구 탭에도 있습니다.</li>
+<li>들고 우클릭하면 입력창이 열립니다. <b>확인</b>은 바꾸기, <b>초기화</b>는 원래 이름으로, <b>취소</b>는 닫기입니다.</li>
+<li>써도 사라지지 않아서 계속 다시 쓸 수 있습니다.</li>
+</ul>
+
+<h2>색과 글꼴</h2>
+<p><code>&amp;</code> 뒤에 글자를 붙이면 그 뒤부터 색이나 모양이 바뀝니다.</p>
+<table>
+<tr><th>코드</th><th>효과</th><th>코드</th><th>효과</th></tr>
+<tr><td><code>&amp;0</code></td><td>검정</td><td><code>&amp;8</code></td><td>진회색</td></tr>
+<tr><td><code>&amp;1</code></td><td>진파랑</td><td><code>&amp;9</code></td><td>파랑</td></tr>
+<tr><td><code>&amp;2</code></td><td>진초록</td><td><code>&amp;a</code></td><td>연두</td></tr>
+<tr><td><code>&amp;3</code></td><td>청록</td><td><code>&amp;b</code></td><td>하늘</td></tr>
+<tr><td><code>&amp;4</code></td><td>진빨강</td><td><code>&amp;c</code></td><td>빨강</td></tr>
+<tr><td><code>&amp;5</code></td><td>보라</td><td><code>&amp;d</code></td><td>분홍</td></tr>
+<tr><td><code>&amp;6</code></td><td>주황(금색)</td><td><code>&amp;e</code></td><td>노랑</td></tr>
+<tr><td><code>&amp;7</code></td><td>회색</td><td><code>&amp;f</code></td><td>흰색</td></tr>
+<tr><td><code>&amp;l</code></td><td><b>굵게</b></td><td><code>&amp;o</code></td><td><i>기울임</i></td></tr>
+<tr><td><code>&amp;n</code></td><td>밑줄</td><td><code>&amp;m</code></td><td>취소선</td></tr>
+<tr><td><code>&amp;k</code></td><td>글자가 계속 바뀜</td><td><code>&amp;r</code></td><td>서식 초기화</td></tr>
+</table>
+<p>예: <code>/nick &amp;c&amp;lRoru</code> → 빨간 굵은 글씨로 「Roru」</p>
+
+<h2>알아 둘 것</h2>
+<ul>
+<li>닉네임은 저장돼서 서버를 다시 켜도 남습니다.</li>
+<li>한글 닉네임이 되는지는 아직 확인하지 않았습니다. 안 되면 알려 주세요.</li>
+<li><b>채팅</b> 이름은 모두에게 바뀌어 보입니다. <b>머리 위 이름</b>과 <b>탭 접속자 목록</b>은 이 모드를 넣은 사람에게만 바뀌어 보입니다. 모드팩에 들어 있으니 최신 팩을 받으세요.</li>
+<li>귓속말(<code>/msg</code>), 파티 초대(<code>/parties invite</code>), 관리자 명령어처럼 <b>플레이어를 지정하는 곳</b>에는 원래 계정 이름을 씁니다. 누군지 모르겠으면 <code>/realname 닉네임</code>으로 찾으세요.</li>
+<li>[[Parties]], [[Open Parties and Claims]], [[Simple Voice Chat]] 같은 모드 화면에는 원래 이름이 나올 수 있습니다.</li>
+</ul>
+`
+});

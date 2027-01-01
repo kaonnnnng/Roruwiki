@@ -412,6 +412,7 @@ Roru.mods = [
  {"id": "waveycapes", "name": "WaveyCapes", "cat": "visual", "jar": "waveycapes-forge-1.11.3-mc1.20.1.jar", "url": "https://modrinth.com/mod/wavey-capes", "desc": "망토가 바람에 펄럭임"},
  {"id": "waystones", "name": "Waystones", "cat": "navigation", "jar": "waystones-forge-1.20.1-14.1.21.jar", "url": "https://mods.twelveiterations.com/minecraft/waystones", "desc": "웨이스톤 사이 순간이동"},
  {"id": "watut", "name": "What Are They Up To", "cat": "comm", "jar": "watut-forge-1.20.1-1.2.3.jar", "url": "", "desc": "다른 플레이어 상태(입력 중 등) 표시"},
+ {"id": "servernick", "name": "Server Nick", "cat": "comm", "jar": "Server Nick (Forge 1.20.1)", "url": "https://www.curseforge.com/minecraft/mc-mods/server-nick", "desc": "/nick으로 서버 안 표시 이름 바꾸기"},
  {"id": "dungeons_arise", "name": "When Dungeons Arise", "cat": "dungeon", "jar": "DungeonsArise-1.20.x-2.1.58-release.jar", "url": "https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise", "desc": "대형 던전·구조물"},
  {"id": "dungeons_arise_seven_seas", "name": "When Dungeons Arise: Seven Seas", "cat": "dungeon", "jar": "DungeonsAriseSevenSeas-1.20.x-1.0.2-forge.jar", "url": "https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise", "desc": "바다의 대형 선박 구조물"},
  {"id": "wunderlib", "name": "WunderLib", "cat": "lib", "jar": "WunderLib-20.0.2.jar", "url": "https://github.com/quiqueck/wunderlib", "desc": "유틸리티 라이브러리"},

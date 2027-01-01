@@ -1,6 +1,6 @@
 Roru.page({
   title: "대문",
-  updated: "2026-12-31",
+  updated: "2027-01-01",
   aliases: ["메인", "홈"],
   body: `
 <box>
@@ -30,6 +30,7 @@ Roru.page({
 <li>기지를 정하면 <code>/openpac-claims claim</code>으로 땅 보호</li>
 <li>같이 다닐 친구와 <code>/parties invite 닉네임</code>, 파티장이 <code>/parties friendlyfire off</code></li>
 <li>보이는 <b>전송석</b>은 우클릭해서 켜 두기</li>
+<li>닉네임을 바꾸고 싶으면 <code>/nick 이름</code> ([[Server Nick]])</li>
 </ul>
 <p class="hub-more">→ [[초보자 가이드]] · [[Open Parties and Claims]] · [[Parties]]</p>
 </div>
